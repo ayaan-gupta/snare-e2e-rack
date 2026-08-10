@@ -363,5 +363,3 @@ pass on real IO objects, although it is recognized that this approach
 is not directly compatible with HTTP/2.
 
 == Thanks
-Some parts of this specification are adopted from {PEP 333 – Python Web Server Gateway Interface v1.0}[https://peps.python.org/pep-0333/]
-I'd like to thank everyone involved in that effort.
