@@ -399,7 +399,9 @@ module Rack
             end
           when :x_forwarded
             if value = get_header(HTTP_X_FORWARDED_HOST)
-              return wrap_ipv6(split_header(value).last)
+              if forwarded_host = split_header(value).last
+                return wrap_ipv6(forwarded_host)
+              end
             end
           end
         end
